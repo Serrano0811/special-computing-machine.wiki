@@ -1,0 +1,13 @@
+Welcome to the special-computing-machine wiki!
+
+To test this demo you'll need to follow these steps:
+
+1. Download NodeJS:
+   1.1. You can download at:
+      https://nodejs.org/en/
+   1.2. Do the tuts if you're interested in moar NodeJS at:
+      http://nodeschool.io/
+2. Install Bower:
+   https://bower.io/#install-bower
+3. Follow the steps provided by the polymer project:
+   https://www.polymer-project.org/1.0/start/first-element/intro
